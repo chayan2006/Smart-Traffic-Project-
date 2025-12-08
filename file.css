@@ -1,0 +1,359 @@
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Keyframe animations from the original React file */
+        @keyframes fade-in-up {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fade-in-up 0.5s ease-out forwards;
+        }
+
+        @keyframes gradient-bg {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .animate-gradient-bg {
+            background: linear-gradient(-45deg, #0f172a, #0b2c3a, #0f172a, #1a3a3a);
+            background-size: 400% 400%;
+            animation: gradient-bg 15s ease infinite;
+        }
+
+        @keyframes nav-underline {
+            from {
+                transform: scaleX(0);
+            }
+
+            to {
+                transform: scaleX(1);
+            }
+        }
+
+        .animate-nav-underline {
+            animation: nav-underline 0.3s ease-out;
+        }
+
+        /* Custom styles for range input thumbs */
+        .range-thumb::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            background: #22d3ee;
+            cursor: pointer;
+            border-radius: 50%;
+            border: 2px solid #0f172a;
+            box-shadow: 0 0 10px #22d3ee;
+        }
+
+        .range-thumb::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            background: #22d3ee;
+            cursor: pointer;
+            border-radius: 50%;
+            border: 2px solid #0f172a;
+            box-shadow: 0 0 10px #22d3ee;
+        }
+
+        @keyframes spin-slow {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .animate-spin-slow {
+            animation: spin-slow 10s linear infinite;
+        }
+
+        @keyframes scan-line {
+            0% {
+                transform: translateY(-10px);
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 1;
+            }
+
+            80% {
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(150%);
+                opacity: 0;
+            }
+        }
+
+        .animate-scan-line {
+            animation: scan-line 5s linear infinite;
+        }
+
+        @keyframes alert-blink {
+            50% {
+                border-color: rgba(239, 68, 68, 1);
+                box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+            }
+        }
+
+        .animate-alert-blink {
+            animation: alert-blink 2s ease-in-out infinite;
+        }
+
+        /* Traffic flow animations */
+        @keyframes flow-1 {
+            0% {
+                left: -50%;
+                top: 20%;
+            }
+
+            100% {
+                left: 100%;
+                top: 20%;
+            }
+        }
+
+        @keyframes flow-2 {
+            0% {
+                left: -33%;
+                top: 50%;
+            }
+
+            100% {
+                left: 100%;
+                top: 50%;
+            }
+        }
+
+        @keyframes flow-3 {
+            0% {
+                top: -25%;
+                left: 40%;
+                transform: rotate(90deg);
+            }
+
+            100% {
+                top: 100%;
+                left: 40%;
+                transform: rotate(90deg);
+            }
+        }
+
+        @keyframes flow-4 {
+            0% {
+                top: -50%;
+                left: 70%;
+                transform: rotate(90deg);
+            }
+
+            100% {
+                top: 100%;
+                left: 70%;
+                transform: rotate(90deg);
+            }
+        }
+
+        @keyframes flow-fast {
+            0% {
+                top: -50%;
+                left: 70%;
+                transform: rotate(90deg);
+            }
+
+            100% {
+                top: 100%;
+                left: 70%;
+                transform: rotate(90deg);
+            }
+        }
+
+        .animate-flow-1 {
+            animation: flow-1 8s linear infinite;
+            animation-delay: 1s;
+        }
+
+        .animate-flow-2 {
+            animation: flow-2 6s linear infinite;
+            animation-delay: 2s;
+        }
+
+        .animate-flow-3 {
+            animation: flow-3 7s linear infinite;
+            animation-delay: 0s;
+        }
+
+        .animate-flow-4 {
+            animation: flow-4 9s linear infinite;
+            animation-delay: 3s;
+        }
+
+        .animate-flow-fast {
+            animation: flow-fast 4s linear infinite;
+            animation-delay: 0s;
+        }
+
+        .animation-paused {
+            animation-play-state: paused !important;
+        }
+
+        /* Traffic light pulse animations */
+        .animate-pulse-red {
+            animation: pulse-color 3s infinite;
+            animation-delay: 0s;
+        }
+
+        .animate-pulse-yellow {
+            animation: pulse-color 3s infinite;
+            animation-delay: 1s;
+        }
+
+        .animate-pulse-green {
+            animation: pulse-color 3s infinite;
+            animation-delay: 2s;
+        }
+
+        @keyframes pulse-color {
+
+            0%,
+            100% {
+                opacity: 0.3;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        /* Anomaly log scrolling animation */
+        @keyframes scroll {
+            0% {
+                transform: translateY(0);
+            }
+
+            100% {
+                transform: translateY(-50%);
+            }
+        }
+
+        .animate-scroll {
+            animation: scroll 25s linear infinite;
+        }
+
+        /* Hide all pages by default */
+        .page {
+            display: none;
+        }
+
+        /* Styles for the new Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background-color: #0f172a;
+            border: 1px solid #0d9488;
+            border-radius: 1rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            padding: 1.5rem;
+            max-width: 90%;
+            width: 500px;
+        }
+
+        /* Styles for the System Status Indicator */
+        @keyframes pulse-green-status {
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+            }
+
+            50% {
+                box-shadow: 0 0 10px 5px rgba(16, 185, 129, 0);
+            }
+        }
+
+        .status-dot {
+            width: 12px;
+            height: 12px;
+            background-color: #10b981;
+            border-radius: 50%;
+            animation: pulse-green-status 2s infinite;
+        }
+
+        /* Custom select styling */
+        .custom-select {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+
+        /* Styles for Admin Tabs */
+        .admin-tab-content {
+            display: none;
+        }
+
+        .admin-tab-content.active {
+            display: block;
+        }
+
+        @keyframes move-camera {
+            0% {
+                transform: scale(1.05) translate(0%, 0%);
+            }
+
+            25% {
+                transform: scale(1.1) translate(1%, 1%);
+            }
+
+            50% {
+                transform: scale(1.05) translate(0%, 2%);
+            }
+
+            75% {
+                transform: scale(1.1) translate(-1%, 1%);
+            }
+
+            100% {
+                transform: scale(1.05) translate(0%, 0%);
+            }
+        }
+
+        .animate-pan-camera {
+            animation: move-camera 20s ease-in-out infinite alternate;
+        }
